@@ -1,0 +1,122 @@
+{
+  "navLinks": [
+    { "id": "home", "label": "Beranda", "number": "01" },
+    { "id": "product", "label": "Produk", "number": "02" },
+    { "id": "about", "label": "Tentang", "number": "03" },
+    { "id": "contact", "label": "Kontak", "number": "04" }
+  ],
+  "categories": [
+    { "key": "all", "label": "Semua" },
+    { "key": "web-app", "label": "Web & Aplikasi" },
+    { "key": "ai", "label": "AI" },
+    { "key": "server", "label": "Server" },
+    { "key": "roblox", "label": "Map Roblox" }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "title": "Pengembangan Website",
+      "description": "Website profesional dengan desain modern, responsif, dan SEO-friendly untuk memperkuat branding bisnis Anda.",
+      "category": "web-app",
+      "icon": "Globe",
+      "tags": ["JavaScript", "Ruby", "Golang", "React", "Next.js", "Bootstrap", "Tailwind"],
+      "badge": null
+    },
+    {
+      "id": 2,
+      "title": "Aplikasi Mobile",
+      "description": "Aplikasi iOS & Android dengan performa native. Dari desain hingga deployment ke app store.",
+      "category": "web-app",
+      "icon": "SmartphoneCharging",
+      "tags": ["Java", "Kotlin", "Dart", "Flutter", "Android Studio", "Firebase"],
+      "badge": null
+    },
+    {
+      "id": 3,
+      "title": "Remote Server",
+      "description": "Setup, konfigurasi, dan maintenance server cloud dengan monitoring 24/7 dan deployment otomatis.",
+      "category": "server",
+      "icon": "Server",
+      "tags": ["Debian", "Ubuntu", "Docker"],
+      "badge": null
+    },
+    {
+      "id": 4,
+      "title": "Pengembangan Map Roblox",
+      "description": "Pembuatan map Roblox interaktif dan immersive dengan framework modern yang optimized.",
+      "category": "roblox",
+      "icon": "Box",
+      "tags": ["Lua", "Luau", "Roblox Studio", "Knit", "Rojo", "React-Roblox"],
+      "badge": null
+    },
+    {
+      "id": 5,
+      "title": "E-Commerce Platform",
+      "description": "Platform toko online lengkap dengan payment gateway, inventory management, dan dashboard admin.",
+      "category": "web-app",
+      "icon": "ShoppingCart",
+      "tags": ["Next.js", "Ruby On Rails", "PostgreSQL", "MySQL", "MongoDB"],
+      "badge": null
+    },
+    {
+      "id": 6,
+      "title": "VPS & Dedicated Server",
+      "description": "Solusi hosting dedicated — Coming Soon! Sedang kami siapkan dengan performa terbaik untuk kebutuhan Anda.",
+      "category": "server",
+      "icon": "HardDrive",
+      "tags": ["Nginx"],
+      "badge": "coming-soon"
+    },
+    {
+      "id": 7,
+      "title": "AI Chat Assistant",
+      "description": "AI serbaguna untuk coding, konten kreatif, riset mendalam, hingga otomasi tugas — asisten pintar yang siap membantu kapan saja.",
+      "category": "ai",
+      "icon": "Sparkles",
+      "tags": ["Coding", "Creative", "Research", "Agent"],
+      "badge": "try-now"
+    }
+  ],
+  "contactOptions": [
+    {
+      "id": "whatsapp",
+      "icon": "MessageCircle",
+      "label": "WhatsApp",
+      "handle": "+62-881-0100-04328",
+      "href": "https://wa.me/62881010004328",
+      "color": "text-green-400",
+      "bgColor": "bg-green-500/10 border-green-500/20 hover:border-green-500/30 hover:bg-green-500/15"
+    },
+    {
+      "id": "instagram",
+      "icon": "Camera",
+      "label": "Instagram",
+      "handle": "@moch.izzan",
+      "href": "https://instagram.com/moch.izzan",
+      "color": "text-pink-400",
+      "bgColor": "bg-pink-500/10 border-pink-500/20 hover:border-pink-500/30 hover:bg-pink-500/15"
+    },
+    {
+      "id": "email",
+      "icon": "Mail",
+      "label": "Email",
+      "handle": "miproduction.help@gmail.com",
+      "href": "mailto:miproduction.help@gmail.com",
+      "color": "text-blue-400",
+      "bgColor": "bg-blue-500/10 border-blue-500/20 hover:border-blue-500/30 hover:bg-blue-500/15"
+    }
+  ],
+  "socialLinks": [
+    { "label": "Instagram", "handle": "@moch.izzan", "href": "https://instagram.com/moch.izzan" },
+    { "label": "WhatsApp", "handle": "+62-881-0100-04328", "href": "https://wa.me/62881010004328" },
+    { "label": "Email", "handle": "miproduction.help@gmail.com", "href": "mailto:miproduction.help@gmail.com" }
+  ],
+  "services": [
+    "Website",
+    "Aplikasi Mobile",
+    "Chat AI",
+    "Server Remote",
+    "Map Roblox",
+    "E-Commerce"
+  ]
+}
